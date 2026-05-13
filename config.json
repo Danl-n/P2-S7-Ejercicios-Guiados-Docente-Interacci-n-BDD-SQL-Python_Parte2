@@ -1,0 +1,5 @@
+{
+    "name_server": "Nad16",
+    "database": "StreamMusic",
+    "controlador_odbc": "ODBC Driver 17 for SQL Server"
+}
